@@ -6,15 +6,15 @@ class DigitalClock(tk.Tk):
     def __init__(self):
         super().__init__()
         self.title("Digital Clock")
-        self.configure(bg="black")
+        self.configure(bg="SteelBlue")
         self.geometry("400x150")
         self.resizable(False, False)
 
         self.time_label = tk.Label(
             self,
             font=("Segoe UI", 48, "bold"),
-            fg="cyan",
-            bg="black"
+            fg="white",
+            bg="SteelBlue"
         )
         self.time_label.pack(expand=True)
 
