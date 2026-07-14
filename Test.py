@@ -10,6 +10,15 @@ class DigitalClock(tk.Tk):
         self.geometry("400x150")
         self.resizable(False, False)
 
+        self.welcome_label = tk.Label(
+            self,
+            text="welcome to first git hub demo",
+            font=("Segoe UI", 12),
+            fg="black",
+            bg="SteelBlue"
+        )
+        self.welcome_label.pack()
+
         self.time_label = tk.Label(
             self,
             font=("Segoe UI", 48, "bold"),
